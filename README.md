@@ -1,6 +1,7 @@
 # pipelines-google
 
 
+
 App sencilla en **Streamlit** preparada para desplegarse en **Google Cloud Run** conectando este repositorio (despliegue continuo con Cloud Build).
 
 ## Ejecutar en local
